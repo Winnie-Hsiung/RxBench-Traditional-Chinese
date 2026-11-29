@@ -84,3 +84,4 @@ npm run preview
 - 靈感與基礎互動架構參考自 [Winnie-Hsiung/Pharmacy-pill-id-game](https://github.com/Winnie-Hsiung/Pharmacy-pill-id-game)。
 - 實拍藥品影像來源：美國國家醫學圖書館 **NIH NLM C3PI** 公開藥品影像資料庫；離線或影像載入失敗時將自動切換為內建高精細向量藥品圖示。
 - **教育聲明**：本應用程式僅供藥學教育、國考複習與外觀辨識訓練使用，實際臨床調劑與用藥請一律以衛福部核准仿單、各醫療院所藥品資料及執業藥師專業判讀為準。
+- Google AI Studio 協同製作
