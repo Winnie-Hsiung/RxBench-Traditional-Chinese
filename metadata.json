@@ -1,0 +1,6 @@
+{
+  "name": "RxBench 藥典辨識台",
+  "description": "台灣臨床常用健保藥品與美國 NIH 藥典實拍辨識訓練遊戲，透過外觀刻字、形狀顏色與雙階段臨床功能測驗，強化藥師國考與調劑實務記憶。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
