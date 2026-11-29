@@ -19,8 +19,10 @@
 - **學習分析與自適應錯題強化**：自動於瀏覽器本機（`localStorage`）儲存答題紀錄、精熟度與各藥理分類正確率，並依間隔重複權重自動加強易錯藥品。
 
 ---
+## 方法一：直接使用瀏覽器開啟 https://Winnie-Hsiung.github.io/RxBench-Traditional-Chinese/
 
-## 快速開始：在個人電腦下載並執行 (Run Locally)
+
+## 方法二：在個人電腦下載並執行 (Run Locally)
 
 ### 環境需求
 - [Node.js](https://nodejs.org/) 18 以上（建議 Node.js 20 LTS）
@@ -51,17 +53,6 @@ npm run build
 npm run preview
 ```
 
----
-
-## 部署至 GitHub Pages（讓使用者直接於瀏覽器開啟）
-
-本專案已內建相對路徑建置設定（`base: './'`）與 GitHub Actions 自動部署流程（`.github/workflows/deploy.yml`）：
-
-1. 將本專案推送至你的 GitHub 儲存庫（預設分支為 `main`）。
-2. 前往 GitHub 儲存庫的 **Settings → Pages**。
-3. 在 **Build and deployment → Source** 選擇 **GitHub Actions**。
-4. 推送至 `main` 分支（或於 **Actions** 分頁手動執行 `Deploy RxBench TW to GitHub Pages`）後，約 1–2 分鐘即可透過以下網址於瀏覽器直接使用：
-   `https://<你的帳號>.github.io/<你的專案名稱>/`
 
 ---
 
