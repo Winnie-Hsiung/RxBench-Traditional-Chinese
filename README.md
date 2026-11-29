@@ -29,8 +29,8 @@
 
 ```bash
 # 1. 下載專案（或直接於 GitHub 點選 Code -> Download ZIP 並解壓縮）
-git clone https://github.com/<你的帳號>/<你的專案名稱>.git
-cd <你的專案名稱>
+git clone https://github.com/Winnie-Hsiung/RxBench-Traditional-Chinese.git
+cd RxBench-Traditional-Chinese
 
 # 2. 安裝相依套件
 npm install
