@@ -19,6 +19,26 @@
 - **學習分析與自適應錯題強化**：自動於瀏覽器本機（`localStorage`）儲存答題紀錄、精熟度與各藥理分類正確率，並依間隔重複權重自動加強易錯藥品。
 
 ---
+
+<img width="1542" height="1058" alt="UI_User_interface" src="https://github.com/user-attachments/assets/c32be5c3-76f0-4a46-8579-66384998c6dc" />
+User interface
+
+---
+
+<img width="1538" height="1056" alt="UI_Test_screen" src="https://github.com/user-attachments/assets/ac796a26-8499-452c-bc7a-541a7efff4c1" />
+Test screen
+
+---
+
+<img width="1539" height="1053" alt="UI_Medicine_list" src="https://github.com/user-attachments/assets/6c5448f8-598e-412b-b5bd-5338e809e43e" />
+Medicine list
+
+---
+
+![Uploading UI_Learning_analysis.png…]()
+Learning analysis
+
+---
 ## 方法一：直接使用瀏覽器開啟 https://Winnie-Hsiung.github.io/RxBench-Traditional-Chinese/
 
 
