@@ -40,7 +40,10 @@ Medicine list
 Learning analysis
 
 ---
-## 方法一：直接使用瀏覽器開啟 https://Winnie-Hsiung.github.io/RxBench-Traditional-Chinese/
+## 方法一：直接使用瀏覽器開啟 
+
+- https://rxbench-tw.ai.studio
+- https://Winnie-Hsiung.github.io/RxBench-Traditional-Chinese/
 
 
 ## 方法二：在個人電腦下載並執行 (Run Locally)
