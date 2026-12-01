@@ -35,7 +35,8 @@ Medicine list
 
 ---
 
-![Uploading UI_Learning_analysis.png…]()
+<img width="1542" height="1055" alt="UI_Learning_analysis" src="https://github.com/user-attachments/assets/73b31043-50fe-443e-af81-2a60763737d4" />
+
 Learning analysis
 
 ---
