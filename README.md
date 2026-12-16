@@ -1,5 +1,7 @@
 # RxBench 藥典辨識台 (Traditional Chinese Pill Identification Trainer)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25276215.svg)](https://doi.org/10.5281/zenodo.25276215)
+
 **Created by Shih-Yi Winnie Hsiung**
 
 繁體中文版臨床口服藥品外觀與藥理雙階段辨識訓練台，結合**台灣醫學中心／健保常用口服藥品**（含刻字、劑型、刻痕、健保代碼與國考重點）與**美國國家醫學圖書館 NIH C3PI 實拍微距影像**，專為台灣藥學生、藥師國考考生與臨床調劑人員打造。
