@@ -1,0 +1,24 @@
+{
+  "title": "RxBench Traditional Chinese: Clinical Pill Identification and Pharmacology Trainer",
+  "upload_type": "software",
+  "description": "Traditional Chinese static web trainer (React 19, TypeScript, Vite) for clinical oral medication appearance and pharmacology recognition, combining 55 Taiwan medical center/NHI oral medications and 56 US NIH C3PI macro photographs (111 items total). Provides two-stage quizzes (appearance/imprint identification and clinical indication), multi-level zoom (1x, 2.15x, 3.1x) with side-by-side comparison, a searchable NHI formulary, and localStorage spaced-repetition error reinforcement.",
+  "creators": [
+    {
+      "name": "Hsiung, Shih-Yi",
+      "affiliation": "Glycan and Life Systems Integration Center (GaLSIC), Soka University, Tokyo, Japan",
+      "orcid": "0000-0003-0363-5987"
+    }
+  ],
+  "keywords": [
+    "Traditional Chinese",
+    "pharmacy education",
+    "pill identification",
+    "Taiwan NHI",
+    "pharmacology",
+    "spaced repetition",
+    "React",
+    "TypeScript"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
